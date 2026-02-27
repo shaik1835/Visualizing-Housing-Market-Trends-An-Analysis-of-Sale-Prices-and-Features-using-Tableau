@@ -100,6 +100,6 @@ To successfully complete this project, the following activities are performed st
 ---
 
 ## 👨‍💻 Author
-**Name:** Fairoz  
+**Name:** Shaik Fairose  
 **Project Type:** Data Visualization & Web Integration  
-**Course:** Academic Project (Semester)
+**Course:** Academic Project (6th Semester)
